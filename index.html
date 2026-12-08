@@ -1,0 +1,65 @@
+Warning: fs was declared with const; use let for reassignable variables.
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TCP/IP Protocol Suite</title>
+  <style>
+    :root { color-scheme: light; --ink: #182235; --muted: #526078; --blue: #1769aa; --line: #d8e1ec; --paper: #fff; --wash: #f3f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.6 system-ui, Segoe UI, sans-serif; }
+    main { max-width: 1000px; margin: 36px auto; padding: 0 20px; }
+    header { padding: 28px; border-radius: 16px; color: white; background: linear-gradient(120deg, #123f68, #2476ac); }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); }
+    header p { margin: 0; color: #e8f3ff; }
+    .student { margin: 18px 0 26px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+    .student strong { margin-right: 8px; }
+    .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    article { padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: 0 4px 14px #1b35500b; }
+    h2 { margin: 0 0 10px; color: var(--blue); font-size: 1.15rem; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin: 5px 0; }
+    .note { color: var(--muted); font-size: .92rem; }
+    footer { margin-top: 24px; color: var(--muted); font-size: .9rem; }
+    @media print { body { background: white; } main { margin: 0 auto; } article { break-inside: avoid; box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>TCP/IP Protocol Suite</h1>
+      <p>A quick guide to protocols used to communicate across interconnected networks.</p>
+    </header>
+    <section class="student" aria-label="Student details">
+      <strong>Name:</strong> [Enter your name]
+      &nbsp;&nbsp; <strong>Register Number:</strong> [Enter your register number]
+    </section>
+    <section class="layers" aria-label="TCP/IP protocol layers">
+      <article>
+        <h2>Application Layer</h2>
+        <p class="note">Provides network services directly to applications.</p>
+        <ul><li>HTTP / HTTPS — web pages and APIs</li><li>DNS — domain name lookup</li><li>DHCP — automatic network configuration</li><li>SMTP, IMAP, POP3 — email</li><li>FTP / SFTP — file transfer</li><li>SSH — secure remote access</li><li>SNMP — network monitoring</li><li>NTP — time synchronization</li></ul>
+      </article>
+      <article>
+        <h2>Transport Layer</h2>
+        <p class="note">Carries data between application processes.</p>
+        <ul><li>TCP — reliable, ordered delivery</li><li>UDP — lightweight datagrams</li><li>SCTP — message-oriented transport</li></ul>
+      </article>
+      <article>
+        <h2>Internet Layer</h2>
+        <p class="note">Addresses and routes packets between networks.</p>
+        <ul><li>IPv4 / IPv6 — logical addressing and packet delivery</li><li>ICMP / ICMPv6 — diagnostics and error reporting</li><li>IGMP — IPv4 multicast membership</li><li>IPsec — network-layer security</li><li>ARP — IPv4 address resolution on a local link</li><li>NDP — IPv6 neighbor discovery</li></ul>
+      </article>
+      <article>
+        <h2>Network Access Layer</h2>
+        <p class="note">Moves frames across the local physical or wireless link.</p>
+        <ul><li>Ethernet (IEEE 802.3)</li><li>Wi-Fi (IEEE 802.11)</li><li>PPP — point-to-point links</li><li>MAC — link-layer addressing and access</li></ul>
+      </article>
+    </section>
+    <footer>TCP/IP is commonly described using four layers. Protocols shown are representative examples.</footer>
+  </main>
+</body>
+</html>
+
+
