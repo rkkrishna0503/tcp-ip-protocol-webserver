@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 ﻿from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
